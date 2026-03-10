@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Temple by Region Slider</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main>
+      <section id="temple" class="templeall">
+        <div class="overlay">
+          <header class="heading">
+            <h1>วัดไทยตามภูมิภาค</h1>
+            <p>ชมความงดงามของวัดไทยทั่วประเทศ</p>
+          </header>
+
+          <div class="controls">
+            <div class="control-group">
+              <span>Columns:</span>
+              <button type="button" data-cols="2">2</button>
+              <button type="button" data-cols="3" class="active">3</button>
+              <button type="button" data-cols="4">4</button>
+            </div>
+            <div class="control-group">
+              <span>Autoplay:</span>
+              <label class="toggle">
+                <input type="checkbox" id="autoplayToggle" checked />
+                <span class="slider"></span>
+              </label>
+            </div>
+          </div>
+
+          <div class="slider-wrapper">
+            <div id="watthai" class="wat" data-cols="3">
+              <article class="wat-item">
+                <img
+                  id="imagewatthai"
+                  class="imagewatthai2"
+                  src="./image/imagewatthai5.png"
+                  alt="วัดพระธาตุดอยสุเทพ ภาคเหนือ"
+                  onerror="this.onerror=null;this.src='./image/placeholder.jpg';"
+                />
+                <h2>ภาคเหนือ – วัดพระธาตุดอยสุเทพ</h2>
+              </article>
+
+              <article class="wat-item">
+                <img
+                  class="imagewatthai2"
+                  src="./image/imagewatthai1.png"
+                  alt="วัดพระแก้ว ภาคกลาง"
+                  onerror="this.onerror=null;this.src='./image/placeholder.jpg';"
+                />
+                <h2>ภาคกลาง – วัดพระศรีรัตนศาสดาราม (วัดพระแก้ว)</h2>
+              </article>
+
+              <article class="wat-item">
+                <img
+                  class="imagewatthai2"
+                  src="./image/imagewatthai4.png"
+                  alt="วัดหลวงพ่อโต ภาคตะวันออกเฉียงเหนือ"
+                  onerror="this.onerror=null;this.src='./image/placeholder.jpg';"
+                />
+                <h2>ภาคตะวันออกเฉียงเหนือ – วัดหลวงพ่อโต</h2>
+              </article>
+
+              <article class="wat-item">
+                <img
+                  class="imagewatthai2"
+                  src="./image/imagewatthai3.png"
+                  alt="วัดแสนสุขสุทธิวราราม ภาคตะวันออก"
+                  onerror="this.onerror=null;this.src='./image/placeholder.jpg';"
+                />
+                <h2>ภาคตะวันออก – วัดแสนสุขสุทธิวราราม</h2>
+              </article>
+
+              <article class="wat-item">
+                <img
+                  class="imagewatthai2"
+                  src="./image/imagewatthai2.png"
+                  alt="วัดถ้ำเสือ ภาคใต้"
+                  onerror="this.onerror=null;this.src='./image/placeholder.jpg';"
+                />
+                <h2>ภาคใต้ – วัดถ้ำเสือ</h2>
+              </article>
+
+              <article class="wat-item">
+                <img
+                  class="imagewatthai2"
+                  src="./image/imagewatthai1.png"
+                  alt="วัดพระแก้ว ภาคกลาง"
+                  onerror="this.onerror=null;this.src='./image/placeholder.jpg';"
+                />
+                <h2>ภาคกลาง - วัดพระแก้ว</h2>
+              </article>
+            </div>
+          </div>
+
+          <div class="dots" id="dots"></div>
+        </div>
+      </section>
+    </main>
+
+    <script src="./script.js"></script>
+  </body>
+  </html>
+
